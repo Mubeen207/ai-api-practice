@@ -3,8 +3,8 @@ import 'dotenv/config'
 import askGemini from "./questionsToAi/post.js";
 const router = express.Router();
 
-const routes = () => {
+// const routes = () => {
   router.post("/api/ask", askGemini);
-};
+// };
 
-export default routes;
+export default router;
