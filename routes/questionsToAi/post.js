@@ -5,6 +5,8 @@ const ai = new GoogleGenAI({
 });
 
 const askGemini = async (req, res) => {
+  console.log("👉 1. API Endpoint hit hua!"); 
+    console.log("📦 2. Frontend (Postman) se yeh data aaya:", req.body);
   try {
     const userMessage = req.body.message;
     if (!userMessage) {
