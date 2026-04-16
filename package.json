@@ -10,6 +10,9 @@
     "start:dev": "nodemon index.js"
   },
   "dependencies": {
+    "@google/genai": "^1.50.1",
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "nodemon": "^3.1.14"
   }
