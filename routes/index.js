@@ -1,6 +1,8 @@
 import express from "express";
 const router = express.Router();
 
-const routes = () => {};
+const routes = () => {
+    router.get("/")
+};
 
 export default routes;
