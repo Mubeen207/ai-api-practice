@@ -13,7 +13,7 @@ const askGemini = async (req, res) => {
       return res.status(400).json({ error: "Message is Reqaired" });
     }
     const response = await ai.models.generateContent({
-      model: "gemini-1.5-flash-latest",
+      model: "gemini-2.5-flash",
       contents: userMessage,
     });
     res.status(200).json({ replay: response.text });
