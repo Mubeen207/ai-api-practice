@@ -6,7 +6,7 @@ const app = express();
 
 app.use(express.json());
 
-app.use("/api", routes);
+app.use("/", routes);
 const PORT = process.env.POST || 3000;
 app.listen(PORT, () => {
   console.log("Server is running on port 3000");

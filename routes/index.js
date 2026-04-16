@@ -3,7 +3,7 @@ import askGemini from "./questionsToAi/post.js";
 const router = express.Router();
 
 const routes = () => {
-  router.get("/ask", askGemini);
+  router.get("/api/ask", askGemini);
 };
 
 export default routes;
