@@ -4,7 +4,9 @@ import 'dotenv/config'
 const app = express();
 
 app.use(express.json());
-
+app.get("/" , (req , res) => {
+  res.status(200).send({message : "Server Is Running"})
+})
 app.use("/", routes);
 const PORT = process.env.POST || 3000;
 app.listen(PORT, () => {
