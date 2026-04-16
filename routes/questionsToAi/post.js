@@ -1,7 +1,5 @@
-export default function post() {
-  return (
-    <>
-      <div></div>
-    </>
-  );
+const post = async (req , res) => {
+
 }
+
+export default post;
